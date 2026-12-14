@@ -1,0 +1,8 @@
+{ "register_message" : "Registration successful!",
+  "login_message" : "Login successful!",
+  "user_name" : "Bill Smith",
+  "user_email" : "bill@ex.com",
+  "user_password" : "111111"
+
+
+}
