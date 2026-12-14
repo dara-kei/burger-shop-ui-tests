@@ -7,15 +7,10 @@ from pages.login_form import LoginForm
 from pages.register_form import RegisterForm
 
 
-class MainPage(BasePage):
+class HotDogPage(BasePage):
     def __init__(self, page: Page):
-        unique_el = Label(page, page.get_by_role("heading", name="Juicy Burgers"), "Main page element")
-        super().__init__(page, unique_el, "Main Page")
+        unique_el = Label(page, page.get_by_role("heading", name="Delicious Hot Dogs"), "Hot dogs page unique element")
+        super().__init__(page, unique_el, "Hot Dogs Page")
         self.cart_form = CartForm(page)
         self.login_form = LoginForm(page)
         self.register_form = RegisterForm(page)
-
-
-
-
-
